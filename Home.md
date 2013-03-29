@@ -8,7 +8,7 @@ Setup on Windows
 1. Extract pyglet-1.2alpha1.zip
 1. Run `python setup.py install` to install pyglet
 1. `git clone https://github.com/fogleman/Minecraft` or just download https://github.com/fogleman/Minecraft/raw/master/main.py
-1. Run `python main.py` (Note: right now you need to add `from ctypes import c_float` at the top)
+1. Run `python main.py`
 1. Profit!
 
 Setup on Mac OS X 10.8
