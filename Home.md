@@ -20,3 +20,13 @@ You need to run this with Python 2.6 on OS X 10.8:
 3. Clone the repository with git clone https://github.com/fogleman/Minecraft
 4. cd into the directory then:
 5. arch -i386 /usr/bin/python2.6 main.py
+
+Setup on Ubuntu
+===
+
+1. `sudo apt-get install python-pyglet git`
+1. `git clone https://github.com/fogleman/Minecraft`
+1. `cd Minecraft`
+1. `python main.py`
+
+The game may freeze on some computers.  See [#20](https://github.com/fogleman/Minecraft/issues/20) to fix this.
